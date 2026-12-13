@@ -1,0 +1,6 @@
+.godot/
+export/
+*.tmp
+*.import.tmp
+HANDOFF.md
+_backup_before_v2/HANDOFF.md

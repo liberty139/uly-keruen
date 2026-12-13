@@ -1,0 +1,1 @@
+silk,spice,metal,ceramic,wool,leather,grain,horse,camel,coin,tandyr,map,weight,box,sun,scroll,star,star_off,pin
